@@ -1,0 +1,5 @@
+开启终端服务，打开网站：
+
+cd "/Users/yuer-xiao/Desktop/AI项目/数据分析 copilot/sales-copilot"
+source venv/bin/activate
+streamlit run app.py
